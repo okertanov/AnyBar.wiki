@@ -8,6 +8,6 @@ Links
 [My AnyBar Fork okertanov/AnyBar](https://github.com/okertanov/AnyBar)  
 
 ### Wiki Pages
-[How to build and install](https://github.com/okertanov/AnyBar/wiki/Build) 
+[How to build and install](https://github.com/okertanov/AnyBar/wiki/Build)  
 [Issues & TODOs](https://github.com/okertanov/AnyBar/wiki/TODOs)  
 [How to use](https://github.com/okertanov/AnyBar/wiki/How to use)  
