@@ -9,4 +9,4 @@ Links
 
 ### Wiki Pages
 [Issues & TODOs](https://github.com/okertanov/AnyBar/wiki/TODOs)  
-
+[How to use](https://github.com/okertanov/AnyBar/wiki/How to use)  
