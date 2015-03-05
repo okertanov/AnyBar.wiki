@@ -9,5 +9,5 @@ Issues
 TODOs
 -----
  - Test for leaks;
- - Try to propose 'wip-udp-server' branch to upstream;
+ - :-1: Try to propose 'wip-udp-server' branch to upstream;
  - :white_check_mark: Implement OSA automation to allow AnyBar to be controlled via Apple Script automation;
