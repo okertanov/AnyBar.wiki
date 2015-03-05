@@ -10,4 +10,4 @@ TODOs
 -----
  - Test for leaks;
  - Try to propose 'wip-udp-server' branch to upstream;
- - Implement OSA automation to allow AnyBar to be controlled via Apple Script automation;
+ - :white_check_mark: Implement OSA automation to allow AnyBar to be controlled via Apple Script automation;
